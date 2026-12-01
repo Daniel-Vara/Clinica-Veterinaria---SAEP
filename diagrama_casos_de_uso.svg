@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="700" viewBox="0 0 1180 700" role="img" aria-labelledby="title description">
+  <title id="title">Diagrama de casos de uso — petLove</title>
+  <desc id="description">Administrador gerencia o sistema; usuário normal cadastra pets e agenda; perfil pet consulta seu histórico.</desc>
+  <rect width="1180" height="700" fill="#f4f7f5"/>
+  <text x="590" y="42" text-anchor="middle" font-family="Arial" font-size="26" font-weight="bold" fill="#20332f">Diagrama de Casos de Uso — petLove</text>
+  <rect x="300" y="78" width="825" height="550" rx="14" fill="#fff" stroke="#157a67" stroke-width="2"/>
+  <text x="712" y="110" text-anchor="middle" font-family="Arial" font-size="19" font-weight="bold" fill="#0e5c4d">Sistema de gestão da clínica veterinária</text>
+
+  <g stroke="#91aaa1" stroke-width="1.5">
+    <line x1="185" y1="335" x2="435" y2="175"/>
+    <line x1="185" y1="335" x2="435" y2="270"/>
+    <line x1="185" y1="335" x2="435" y2="365"/>
+    <line x1="185" y1="335" x2="435" y2="460"/>
+    <line x1="185" y1="335" x2="435" y2="555"/>
+    <line x1="185" y1="335" x2="800" y2="175"/>
+    <line x1="185" y1="335" x2="800" y2="270"/>
+    <line x1="185" y1="335" x2="800" y2="365"/>
+    <line x1="185" y1="335" x2="800" y2="460"/>
+    <line x1="185" y1="335" x2="800" y2="555"/>
+  </g>
+
+  <g stroke="#20332f" stroke-width="3" fill="none">
+    <circle cx="150" cy="250" r="24" fill="#fff"/>
+    <line x1="150" y1="274" x2="150" y2="365"/>
+    <line x1="106" y1="304" x2="194" y2="304"/>
+    <line x1="150" y1="365" x2="112" y2="418"/>
+    <line x1="150" y1="365" x2="188" y2="418"/>
+  </g>
+  <text x="150" y="448" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#20332f">Usuário da</text>
+  <text x="150" y="469" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#20332f">clínica</text>
+
+  <g font-family="Arial" font-size="15" text-anchor="middle">
+    <g fill="#e8f4f0" stroke="#157a67" stroke-width="2">
+      <ellipse cx="535" cy="175" rx="120" ry="34"/><ellipse cx="535" cy="270" rx="120" ry="34"/>
+      <ellipse cx="535" cy="365" rx="120" ry="34"/><ellipse cx="535" cy="460" rx="120" ry="34"/>
+      <ellipse cx="535" cy="555" rx="120" ry="34"/>
+      <ellipse cx="900" cy="175" rx="125" ry="34"/><ellipse cx="900" cy="270" rx="125" ry="34"/>
+      <ellipse cx="900" cy="365" rx="125" ry="34"/><ellipse cx="900" cy="460" rx="125" ry="34"/>
+      <ellipse cx="900" cy="555" rx="125" ry="34"/>
+    </g>
+    <g fill="#20332f" font-weight="bold">
+      <text x="535" y="181">Autenticar usuário</text>
+      <text x="535" y="276">Visualizar painel</text>
+      <text x="535" y="371">Buscar tutores</text>
+      <text x="535" y="466">Gerenciar e excluir tutor</text>
+      <text x="535" y="561">Gerenciar e excluir pet</text>
+      <text x="900" y="181">Associar pet a tutor</text>
+      <text x="900" y="276">Cadastrar agendamento</text>
+      <text x="900" y="371">Listar por data</text>
+      <text x="900" y="466">Alterar / cancelar agendamento</text>
+      <text x="900" y="561">Encerrar sessão</text>
+    </g>
+  </g>
+
+  <rect x="345" y="650" width="735" height="30" rx="6" fill="#e8f4f0"/>
+  <text x="712" y="671" text-anchor="middle" font-family="Arial" font-size="13" fill="#0e5c4d">Admin: tudo | Usuário: consulta tutores, cadastra pets e agenda | Pet: histórico próprio.</text>
+</svg>
